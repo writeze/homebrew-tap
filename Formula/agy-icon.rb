@@ -1,8 +1,8 @@
 class AgyIcon < Formula
   desc "One Antigravity, multiple accounts, distinct macOS Dock icons + account-aware Finder tools"
   homepage "https://github.com/writeze/antigravity-icon-kit"
-  url "https://github.com/writeze/antigravity-icon-kit/archive/refs/tags/v0.7.1.tar.gz"
-  sha256 "79ebe7f3bc2e06db843b1c8ec5b0d20ffafcbb302617b9f7dae661d55a5a3602"
+  url "https://github.com/writeze/antigravity-icon-kit/archive/refs/tags/v0.7.2.tar.gz"
+  sha256 "a23e2bfe1135d6b474b540abc5506c8aa9761bc59bf7738e12ef3935512a0c60"
   license "MIT"
 
   depends_on :macos
@@ -13,6 +13,7 @@ class AgyIcon < Formula
     chmod 0755, libexec/"bin/agy-icon"
     chmod 0755, libexec/"bin/agy-path-index"
     chmod 0755, libexec/"mcp/finder-reveal-server.py"
+    chmod 0755, libexec/"mcp/quick-look-hud.js"
     bin.install_symlink libexec/"bin/agy-icon"
   end
 
