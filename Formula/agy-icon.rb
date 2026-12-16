@@ -1,8 +1,8 @@
 class AgyIcon < Formula
   desc "One Antigravity, multiple accounts, distinct macOS Dock icons + account-aware Finder tools"
   homepage "https://github.com/writeze/antigravity-icon-kit"
-  url "https://github.com/writeze/antigravity-icon-kit/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "9a4887b3b88c2916f85378b3301e6402039378f9cbbe397a15ca443f36bba2c4"
+  url "https://github.com/writeze/antigravity-icon-kit/archive/refs/tags/v0.7.1.tar.gz"
+  sha256 "79ebe7f3bc2e06db843b1c8ec5b0d20ffafcbb302617b9f7dae661d55a5a3602"
   license "MIT"
 
   depends_on :macos
